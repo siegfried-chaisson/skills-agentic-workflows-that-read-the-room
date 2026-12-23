@@ -16,6 +16,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   github:
     mode: gh-proxy
@@ -32,11 +33,11 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and `site/content/github-info.md` before making changes. Fetch both https://github.blog/latest/ and https://github.blog/changelog/ with the web-fetch tool.
+Read `notes/mona-notes.md` and `site/content/github-info.md` before making changes. Use the web-fetch tool to fetch https://github.blog/latest/, https://github.blog/changelog/, and https://awesome-copilot.github.com/workflows/.
 
-Use the fetched pages to identify a small number of recent, relevant updates that help developers learn GitHub faster. Include a verified item from each source when one is available. Do not invent titles, dates, claims, or article URLs. Keep summaries short and practical, and cite the original article for every update.
+Use the fetched pages to identify a small number of recent, relevant updates and useful Awesome Copilot workflows that help developers learn GitHub faster. Include a verified item from each source when one is available. Do not invent titles, dates, claims, or URLs. Keep summaries short and practical, and cite the original source for every item.
 
-Preserve the existing editorial content. Add or refresh a `## Latest GitHub Updates` section in `site/content/github-info.md`, with each item as a `###` heading, one short summary paragraph, and a source line in this format: `Source: Month D, YYYY - [GitHub Blog](direct article URL)` or `Source: Month D, YYYY - [GitHub Changelog](direct article URL)`. Put the newest items first, avoid duplicates, and keep the section to at most six items. Follow the existing Markdown structure expected by the site's content parser.
+Preserve the existing editorial content. Add or refresh a `## Latest GitHub Updates` section in `site/content/github-info.md`, with each item as a `###` heading, one short summary paragraph, and a source line in this format: `Source: Month D, YYYY - [GitHub Blog](direct article URL)`, `Source: Month D, YYYY - [GitHub Changelog](direct article URL)`, or `Source: Awesome Copilot Workflows - [Workflow title](direct workflow URL)`. Put dated updates newest first, avoid duplicates, and keep the section to at most six items. Follow the existing Markdown structure expected by the site's content parser.
 
 If either required page cannot be fetched, do not make a partial update; report the run as incomplete with the unavailable source. If both pages are available but there are no qualifying new updates or the file would not change, call `noop` with a brief reason.
 
