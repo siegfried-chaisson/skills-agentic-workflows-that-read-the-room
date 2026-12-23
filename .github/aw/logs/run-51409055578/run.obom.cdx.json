@@ -1,0 +1,171 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:bacce813-75c6-5343-82db-cbc8ae847e71",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "gh-aw:root:48b3eb61b934c2721673940dc282e93f1f7ec3d418a23be1bee5f8ba8c87ff68",
+      "name": "workflow-run-51409055578",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "obom"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "gh-aw:inventory-completeness",
+        "value": "incomplete"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "historical SBOM unavailable: immutable execution provenance unavailable"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "lock-sha256"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "unified session evidence unavailable"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "workflow-hash"
+      },
+      {
+        "name": "gh-aw:run-id",
+        "value": "51409055578"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:10412e768ddd40585c8b5b7aa5b242ea555c5d7dcd19177addba68196700b46a",
+      "name": "container-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "container"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:3500faa21ced2a13c54d83e686f95a51db1ed3de7e45339df5b793e38b8e4dd1",
+      "name": "inference-endpoint-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "inference-endpoint"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:653552e14aa47c6461f166627ff68f44d3aec5ae9a5dc5dfff267ba37c29e93d",
+      "name": "model-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "model"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+      "name": "engine-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "engine"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:a88a13c5eddc180139f9eaccb0d87a906b732bde7ba527415a8b6787aa06a109",
+      "name": "execution-environment-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "execution-environment"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "gh-aw:component:10412e768ddd40585c8b5b7aa5b242ea555c5d7dcd19177addba68196700b46a",
+        "gh-aw:component:3500faa21ced2a13c54d83e686f95a51db1ed3de7e45339df5b793e38b8e4dd1",
+        "gh-aw:component:653552e14aa47c6461f166627ff68f44d3aec5ae9a5dc5dfff267ba37c29e93d",
+        "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+        "gh-aw:component:a88a13c5eddc180139f9eaccb0d87a906b732bde7ba527415a8b6787aa06a109",
+        "gh-aw:root:48b3eb61b934c2721673940dc282e93f1f7ec3d418a23be1bee5f8ba8c87ff68"
+      ],
+      "dependencies": [
+        "gh-aw:root:48b3eb61b934c2721673940dc282e93f1f7ec3d418a23be1bee5f8ba8c87ff68"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "gh-aw:root:48b3eb61b934c2721673940dc282e93f1f7ec3d418a23be1bee5f8ba8c87ff68",
+      "dependsOn": [
+        "gh-aw:component:10412e768ddd40585c8b5b7aa5b242ea555c5d7dcd19177addba68196700b46a",
+        "gh-aw:component:3500faa21ced2a13c54d83e686f95a51db1ed3de7e45339df5b793e38b8e4dd1",
+        "gh-aw:component:653552e14aa47c6461f166627ff68f44d3aec5ae9a5dc5dfff267ba37c29e93d",
+        "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+        "gh-aw:component:a88a13c5eddc180139f9eaccb0d87a906b732bde7ba527415a8b6787aa06a109"
+      ]
+    }
+  ]
+}
