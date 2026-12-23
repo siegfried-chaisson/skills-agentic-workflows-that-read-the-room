@@ -16,6 +16,10 @@ when no ref was supplied. Do not create or edit workflows unless requested.
 
 ## Execution and safety
 
+- Use `gh aw` for authoring and compilation; `copilot` is a separate runtime.
+  Compile Markdown workflows before Actions can execute them.
+- When creating or editing agentic workflow files, do not compile them.
+  Only create or update the markdown workflow file.
 - For incident, health, and failure-related optimization requests,
   use intent routing before generic update, upgrade, or optimization routes.
   First load
